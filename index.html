@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Plastica — Plano de Midia Google Ads 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        /* ============================================================
+           DESIGN SYSTEM — Smart Plastica
+           Palette: warm earthy luxury, mahogany + cream + terracotta
+        ============================================================ */
+        :root {
+            --primary: #5B2C1E;
+            --secondary: #150A07;
+            --text: #574D48;
+            --accent: #814D3F;
+            --cream: #FFF8EE;
+            --beige: #F4EBE2;
+            --sand: #E7CCB5;
+            --taupe: #AF9D8C;
+            --border: #DFD2C7;
+            --dark-brown: #2F201A;
+            --rose: #A67767;
+            --font-heading: 'Cormorant Garamond', serif;
+            --font-body: 'Source Sans 3', sans-serif;
+            --radius-card: 12px;
+            --radius-pill: 100px;
+            --max-width: 1216px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: var(--font-body);
+            font-weight: 400;
+            color: var(--text);
+            background: var(--cream);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ============================================================
+           LAYOUT
+        ============================================================ */
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 2em;
+        }
+
+        section {
+            padding: 5em 0;
+        }
+
+        section:nth-child(even) {
+            background: var(--beige);
+        }
+
+        /* ============================================================
+           TYPOGRAPHY
+        ============================================================ */
+        h1, h2, h3, h4 {
+            font-family: var(--font-heading);
+            color: var(--secondary);
+            line-height: 1.2;
+        }
+
+        h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); font-weight: 700; }
+        h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); font-weight: 700; margin-bottom: 0.5em; }
+        h3 { font-size: clamp(1.3rem, 3vw, 1.6rem); font-weight: 600; margin-bottom: 0.4em; color: var(--primary); }
+        h4 { font-size: 1.1rem; font-weight: 600; margin-bottom: 0.3em; color: var(--accent); }
+
+        p { margin-bottom: 1em; font-size: 1.05rem; }
+
+        .subtitle {
+            font-size: 1.15rem;
+            color: var(--rose);
+            font-weight: 500;
+            margin-bottom: 2em;
+        }
+
+        .label {
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: var(--accent);
+            margin-bottom: 0.5em;
+        }
+
+        /* ============================================================
+           HERO
+        ============================================================ */
+        .hero {
+            background: linear-gradient(180deg, var(--primary) 0%, var(--dark-brown) 100%);
+            color: var(--cream);
+            padding: 6em 0 5em;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: radial-gradient(circle at 30% 50%, rgba(129, 77, 63, 0.3) 0%, transparent 60%),
+                        radial-gradient(circle at 70% 80%, rgba(175, 157, 140, 0.15) 0%, transparent 50%);
+        }
+
+        .hero * { position: relative; z-index: 1; }
+        .hero h1 { color: var(--cream); margin-bottom: 0.3em; }
+        .hero .subtitle { color: var(--sand); font-size: 1.25rem; margin-bottom: 0.5em; }
+
+        .hero-meta {
+            display: flex;
+            gap: 2em;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 2em;
+        }
+
+        .hero-meta-item {
+            background: rgba(175, 157, 140, 0.15);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 248, 238, 0.15);
+            border-radius: var(--radius-card);
+            padding: 1.5em 2em;
+            min-width: 200px;
+        }
+
+        .hero-meta-item .value {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--cream);
+        }
+
+        .hero-meta-item .meta-label {
+            font-size: 0.85rem;
+            color: var(--taupe);
+            font-weight: 500;
+        }
+
+        /* ============================================================
+           CARDS
+        ============================================================ */
+        .card {
+            background: var(--cream);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-card);
+            padding: 2em;
+            margin-bottom: 1.5em;
+        }
+
+        .card-accent {
+            background: var(--sand);
+            border-color: var(--taupe);
+        }
+
+        .card-dark {
+            background: var(--primary);
+            border-color: var(--accent);
+            color: var(--cream);
+        }
+
+        .card-dark h3, .card-dark h4 { color: var(--cream); }
+        .card-dark p { color: var(--sand); }
+        .card-dark .label { color: var(--taupe); }
+
+        /* ============================================================
+           GRID
+        ============================================================ */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5em;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5em;
+        }
+
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1em;
+        }
+
+        @media (max-width: 1024px) {
+            .grid-3 { grid-template-columns: 1fr 1fr; }
+            .grid-4 { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media (max-width: 767px) {
+            .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+            section { padding: 3em 0; }
+            .container { padding: 0 1em; }
+            .hero { padding: 4em 0 3em; }
+            .hero-meta { gap: 1em; }
+        }
+
+        /* ============================================================
+           TABLES
+        ============================================================ */
+        .table-wrap {
+            overflow-x: auto;
+            margin: 1.5em 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+        }
+
+        thead th {
+            background: var(--primary);
+            color: var(--cream);
+            padding: 0.8em 1em;
+            text-align: left;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        thead th:first-child { border-radius: var(--radius-card) 0 0 0; }
+        thead th:last-child { border-radius: 0 var(--radius-card) 0 0; }
+
+        tbody td {
+            padding: 0.75em 1em;
+            border-bottom: 1px solid var(--border);
+        }
+
+        tbody tr:last-child td { border-bottom: none; }
+        tbody tr:nth-child(even) { background: var(--beige); }
+
+        /* ============================================================
+           TAGS / BADGES
+        ============================================================ */
+        .badge {
+            display: inline-block;
+            padding: 0.25em 0.75em;
+            border-radius: var(--radius-pill);
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .badge-accent { background: var(--accent); color: var(--cream); }
+        .badge-outline { border: 1px solid var(--accent); color: var(--accent); background: transparent; }
+        .badge-dark { background: var(--secondary); color: var(--cream); }
+        .badge-muted { background: var(--taupe); color: var(--cream); }
+
+        /* ============================================================
+           KEYWORD ITEMS
+        ============================================================ */
+        .kw-item {
+            display: flex;
+            align-items: center;
+            gap: 1em;
+            padding: 1em 1.5em;
+            background: var(--cream);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-card);
+            margin-bottom: 0.75em;
+        }
+
+        .kw-text {
+            font-family: 'Courier New', monospace;
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--primary);
+            flex: 1;
+        }
+
+        .kw-meta {
+            display: flex;
+            gap: 0.5em;
+            flex-wrap: wrap;
+        }
+
+        /* ============================================================
+           HEADLINE PREVIEW
+        ============================================================ */
+        .ad-preview {
+            background: white;
+            border-radius: var(--radius-card);
+            padding: 1.5em;
+            border: 1px solid #e0e0e0;
+            margin: 1.5em 0;
+            max-width: 600px;
+        }
+
+        .ad-preview .ad-url {
+            font-size: 0.85rem;
+            color: var(--text);
+            margin-bottom: 0.3em;
+        }
+
+        .ad-preview .ad-headline {
+            font-size: 1.2rem;
+            color: #1a0dab;
+            font-weight: 600;
+            margin-bottom: 0.3em;
+            cursor: pointer;
+        }
+
+        .ad-preview .ad-desc {
+            font-size: 0.9rem;
+            color: #4d5156;
+            line-height: 1.4;
+        }
+
+        .ad-preview .ad-badge {
+            display: inline-block;
+            font-size: 0.7rem;
+            font-weight: 700;
+            color: var(--text);
+            border: 1px solid #ccc;
+            border-radius: 3px;
+            padding: 1px 4px;
+            margin-right: 4px;
+            vertical-align: middle;
+        }
+
+        /* ============================================================
+           TREE / STRUCTURE
+        ============================================================ */
+        .tree {
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+            line-height: 1.8;
+            color: var(--primary);
+            background: var(--cream);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-card);
+            padding: 1.5em 2em;
+            overflow-x: auto;
+            white-space: pre;
+        }
+
+        /* ============================================================
+           CHECKLIST
+        ============================================================ */
+        .checklist {
+            list-style: none;
+            padding: 0;
+        }
+
+        .checklist li {
+            padding: 0.75em 0;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75em;
+        }
+
+        .checklist li::before {
+            content: '';
+            width: 20px;
+            height: 20px;
+            min-width: 20px;
+            border: 2px solid var(--accent);
+            border-radius: 4px;
+            margin-top: 2px;
+        }
+
+        .checklist li:last-child { border-bottom: none; }
+
+        /* ============================================================
+           PILLS (nav)
+        ============================================================ */
+        .pill-nav {
+            display: flex;
+            gap: 0.5em;
+            flex-wrap: wrap;
+            margin-bottom: 2em;
+        }
+
+        .pill {
+            padding: 0.5em 1.2em;
+            border-radius: var(--radius-pill);
+            font-size: 0.85rem;
+            font-weight: 600;
+            border: 1px solid var(--border);
+            background: transparent;
+            color: var(--text);
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .pill:hover, .pill.active {
+            background: var(--accent);
+            color: var(--cream);
+            border-color: var(--accent);
+        }
+
+        /* ============================================================
+           COMPARISON
+        ============================================================ */
+        .comparison {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0;
+        }
+
+        .comparison .col-header {
+            background: var(--primary);
+            color: var(--cream);
+            padding: 1em 1.5em;
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        .comparison .col-header:first-child { border-radius: var(--radius-card) 0 0 0; }
+        .comparison .col-header:last-child { border-radius: 0 var(--radius-card) 0 0; }
+
+        @media (max-width: 767px) {
+            .comparison { grid-template-columns: 1fr; }
+            .comparison .col-header:first-child { border-radius: var(--radius-card) var(--radius-card) 0 0; }
+            .comparison .col-header:last-child { border-radius: 0; }
+        }
+
+        /* ============================================================
+           SECTION DIVIDER
+        ============================================================ */
+        .divider {
+            width: 60px;
+            height: 3px;
+            background: var(--accent);
+            border-radius: 2px;
+            margin-bottom: 1.5em;
+        }
+
+        /* ============================================================
+           FOOTER
+        ============================================================ */
+        footer {
+            background: var(--secondary);
+            color: var(--taupe);
+            text-align: center;
+            padding: 3em 0;
+            font-size: 0.9rem;
+        }
+
+        footer strong { color: var(--cream); }
+
+        /* ============================================================
+           NEGATIVE KW GRID
+        ============================================================ */
+        .neg-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5em;
+        }
+
+        .neg-tag {
+            background: var(--secondary);
+            color: var(--cream);
+            padding: 0.3em 0.8em;
+            border-radius: var(--radius-pill);
+            font-size: 0.8rem;
+            font-weight: 500;
+            font-family: 'Courier New', monospace;
+        }
+
+        /* ============================================================
+           PROJECTION BARS
+        ============================================================ */
+        .bar-row {
+            margin-bottom: 1em;
+        }
+
+        .bar-label {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin-bottom: 0.3em;
+        }
+
+        .bar-track {
+            height: 10px;
+            background: var(--border);
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .bar-fill {
+            height: 100%;
+            border-radius: 5px;
+            background: linear-gradient(90deg, var(--accent), var(--primary));
+            transition: width 1s ease;
+        }
+    </style>
+</head>
+<body>
+
+<!-- ============================================================
+     HERO
+============================================================ -->
+<section class="hero">
+    <div class="container">
+        <p class="label" style="color: var(--taupe);">SP3 COMPANY — PLANO DE MIDIA 2026</p>
+        <h1>Smart Plastica</h1>
+        <p class="subtitle">Estrategia Google Ads Search — Moema (SP) + Pelotas (RS)</p>
+        <p style="color: var(--taupe); font-size: 0.95rem; max-width: 600px; margin: 0 auto 2em;">
+            Documento estrategico completo: pesquisa de mercado, estrutura de campanhas,
+            keywords, anuncios, extensoes, negativas e projecoes de performance.
+        </p>
+        <div class="hero-meta">
+            <div class="hero-meta-item">
+                <div class="value">2</div>
+                <div class="meta-label">Contas Google Ads</div>
+            </div>
+            <div class="hero-meta-item">
+                <div class="value">R$ 2K</div>
+                <div class="meta-label">Budget Mensal Total</div>
+            </div>
+            <div class="hero-meta-item">
+                <div class="value">14</div>
+                <div class="meta-label">Keywords Ativas</div>
+            </div>
+            <div class="hero-meta-item">
+                <div class="value">4</div>
+                <div class="meta-label">RSAs Criados</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     1. PERFIL DO CLIENTE
+============================================================ -->
+<section>
+    <div class="container">
+        <p class="label">01 — Perfil do Cliente</p>
+        <h2>Quem e a Smart Plastica</h2>
+        <div class="divider"></div>
+
+        <div class="grid-2">
+            <div>
+                <p>Clinica de cirurgia plastica estetica com presenca em <strong>Sao Paulo (Moema)</strong> e <strong>Pelotas (RS)</strong>. Atende homens e mulheres com procedimentos corporais e faciais, com foco em acolhimento personalizado e seguranca.</p>
+                <p>Slogan: <em>"Onde o sonho vira decisao"</em></p>
+                <p>Todos os cirurgioes sao certificados pela <strong>Sociedade Brasileira de Cirurgia Plastica (SBCP)</strong>.</p>
+            </div>
+            <div class="card card-accent">
+                <h4>Diferenciais</h4>
+                <ul style="padding-left: 1.2em; margin-top: 0.5em;">
+                    <li>Consultoria gratuita por videochamada</li>
+                    <li>Acompanhamento pre e pos-operatorio completo</li>
+                    <li>Fisioterapia pos-operatoria integrada</li>
+                    <li>Parcelamento facilitado</li>
+                    <li>+2.000 pacientes atendidos</li>
+                    <li>5+ anos de experiencia</li>
+                </ul>
+            </div>
+        </div>
+
+        <h3 style="margin-top: 2em;">Procedimentos Oferecidos</h3>
+        <div class="grid-3" style="margin-top: 1em;">
+            <div class="card">
+                <h4>Corporal Feminino</h4>
+                <p style="font-size: 0.95rem;">Protese de Mama, Mastopexia, Abdominoplastia, Lipo HD, Mommy Makeover</p>
+            </div>
+            <div class="card">
+                <h4>Corporal Masculino</h4>
+                <p style="font-size: 0.95rem;">Abdominoplastia Masculina, Lipo HD Masculina, Enxertos Musculares</p>
+            </div>
+            <div class="card">
+                <h4>Facial</h4>
+                <p style="font-size: 0.95rem;">Rinoplastia, Blefaroplastia, Lifting Facial, Otoplastia, Bichectomia</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     2. ANALISE COMPETITIVA
+============================================================ -->
+<section>
+    <div class="container">
+        <p class="label">02 — Analise Competitiva</p>
+        <h2>Concorrentes por Regiao</h2>
+        <div class="divider"></div>
+
+        <div class="grid-2">
+            <div>
+                <h3>Moema / Sao Paulo</h3>
+                <p><span class="badge badge-accent">Alta Concorrencia</span></p>
+                <div class="table-wrap">
+                    <table>
+                        <thead><tr><th>Concorrente</th><th>Ameaca</th></tr></thead>
+                        <tbody>
+                            <tr><td>Dr. Edgar Lopez (ref. Lipo HD)</td><td><span class="badge badge-accent">Alta</span></td></tr>
+                            <tr><td>Dr. Mario Farinazzo (rinoplastia)</td><td><span class="badge badge-accent">Alta</span></td></tr>
+                            <tr><td>Dream Plastic / UP! Plastica</td><td><span class="badge badge-accent">Alta</span></td></tr>
+                            <tr><td>Clinica Infinity</td><td><span class="badge badge-muted">Media</span></td></tr>
+                            <tr><td>Moema Medical Center</td><td><span class="badge badge-muted">Media</span></td></tr>
+                            <tr><td>Mais Cirurgia</td><td><span class="badge badge-muted">Media</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div>
+                <h3>Pelotas / RS</h3>
+                <p><span class="badge badge-outline">Concorrencia Moderada</span></p>
+                <div class="table-wrap">
+                    <table>
+                        <thead><tr><th>Concorrente</th><th>Ameaca</th></tr></thead>
+                        <tbody>
+                            <tr><td>Clinica Dr. Eduardo Machado</td><td><span class="badge badge-accent">Alta</span></td></tr>
+                            <tr><td>Clinica ATOS</td><td><span class="badge badge-muted">Media</span></td></tr>
+                            <tr><td>Clinica ACS</td><td><span class="badge badge-muted">Media</span></td></tr>
+                            <tr><td>Dra. Ana Kraemer</td><td><span class="badge badge-muted">Media</span></td></tr>
+                            <tr><td>Clinica Specialite</td><td><span class="badge badge-outline">Baixa</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     3. ESTRUTURA DAS CAMPANHAS
+============================================================ -->
+<section>
+    <div class="container">
+        <p class="label">03 — Estrutura das Campanhas</p>
+        <h2>Arquitetura Google Ads</h2>
+        <div class="divider"></div>
+
+        <div class="grid-2">
+            <div class="card card-dark">
+                <p class="label">Moema — Sao Paulo</p>
+                <h3>Account ID: 6076372160</h3>
+                <div class="tree" style="background: rgba(255,248,238,0.08); border-color: rgba(255,248,238,0.15); color: var(--sand);">
+[G] [Search] | Smart Plastica Moema | Leads
+├── Budget: R$ 1.000/mes (R$ 33,33/dia)
+├── Bidding: Maximize Conversions
+├── Raio: 20km (R. Canario, 539 - Moema)
+├── Schedule: Seg-Sab 7h-22h
+├── Geo: PRESENCE only
+│
+├── Ad Group: Corporal
+│   ├── "abdominoplastia" [PHRASE]
+│   ├── "lipo hd" [PHRASE]
+│   ├── "lipoaspiracao" [PHRASE]
+│   ├── "mommy makeover" [PHRASE]
+│   └── RSA: 15H + 4D (0 pins)
+│
+└── Ad Group: Mama
+    ├── "protese de mama" [PHRASE]
+    ├── "mastopexia" [PHRASE]
+    ├── "mamoplastia" [PHRASE]
+    └── RSA: 15H + 4D (0 pins)</div>
+            </div>
+
+            <div class="card card-dark">
+                <p class="label">Pelotas — Rio Grande do Sul</p>
+                <h3>Account ID: 5731151001</h3>
+                <div class="tree" style="background: rgba(255,248,238,0.08); border-color: rgba(255,248,238,0.15); color: var(--sand);">
+[G] [Search] | Smart Plastica Pelotas | Leads
+├── Budget: R$ 1.000/mes (R$ 33,33/dia)
+├── Bidding: Maximize Conversions
+├── Raio: 50km (R. Joao Jacob Bainy, 835)
+├── Schedule: Seg-Sab 7h-22h
+├── Geo: PRESENCE only
+│
+├── Ad Group: Corporal
+│   ├── "abdominoplastia" [PHRASE]
+│   ├── "lipo hd" [PHRASE]
+│   ├── "lipoaspiracao" [PHRASE]
+│   ├── "mommy makeover" [PHRASE]
+│   └── RSA: 15H + 4D (0 pins)
+│
+└── Ad Group: Mama
+    ├── "protese de mama" [PHRASE]
+    ├── "mastopexia" [PHRASE]
+    ├── "mamoplastia" [PHRASE]
+    └── RSA: 15H + 4D (0 pins)</div>
+            </div>
+        </div>
+
+        <div class="card" style="margin-top: 2em;">
+            <h4>Por que Maximize Conversions desde o Dia 1?</h4>
+            <p>O Smart Bidding do Google otimiza rapidamente mesmo em contas novas. Iniciar com Manual CPC atrasa a otimizacao sem beneficio real. O unico pre-requisito e ter conversion tracking configurado antes de ativar a campanha.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     4. KEYWORDS
+============================================================ -->
+<section>
+    <div class="container">
+        <p class="label">04 — Palavras-chave</p>
+        <h2>Estrategia de Keywords</h2>
+        <div class="divider"></div>
+
+        <p class="subtitle">7 keywords por conta, todas em Phrase Match. Raio de segmentacao cuida do filtro geografico — sem necessidade de geo-modifiers nas keywords.</p>
+
+        <h3>Ad Group: Corporal (4 keywords)</h3>
+        <div style="margin-bottom: 2em;">
+            <div class="kw-item">
+                <span class="kw-text">"abdominoplastia"</span>
+                <div class="kw-meta">
+                    <span class="badge badge-accent">11K-13K/mes SP</span>
+                    <span class="badge badge-outline">CPC R$12-18</span>
+                </div>
+            </div>
+            <div class="kw-item">
+                <span class="kw-text">"lipo hd"</span>
+                <div class="kw-meta">
+                    <span class="badge badge-accent">3.3K-4K/mes SP</span>
+                    <span class="badge badge-outline">CPC R$14-20</span>
+                </div>
+            </div>
+            <div class="kw-item">
+                <span class="kw-text">"lipoaspiracao"</span>
+                <div class="kw-meta">
+                    <span class="badge badge-accent">7.5K-9K/mes SP</span>
+                    <span class="badge badge-outline">CPC R$12-16</span>
+                </div>
+            </div>
+            <div class="kw-item">
+                <span class="kw-text">"mommy makeover"</span>
+                <div class="kw-meta">
+                    <span class="badge badge-accent">1.5K-2.5K/mes SP</span>
+                    <span class="badge badge-outline">CPC R$10-15</span>
+                </div>
+            </div>
+        </div>
+
+        <h3>Ad Group: Mama (3 keywords)</h3>
+        <div style="margin-bottom: 2em;">
+            <div class="kw-item">
+                <span class="kw-text">"protese de mama"</span>
+                <div class="kw-meta">
+                    <span class="badge badge-accent">5K-7K/mes SP</span>
+                    <span class="badge badge-outline">CPC R$10-16</span>
+                </div>
+            </div>
+            <div class="kw-item">
+                <span class="kw-text">"mastopexia"</span>
+                <div class="kw-meta">
+                    <span class="badge badge-accent">2.5K-3.5K/mes SP</span>
+                    <span class="badge badge-outline">CPC R$8-14</span>
+                </div>
+            </div>
+            <div class="kw-item">
+                <span class="kw-text">"mamoplastia"</span>
+                <div class="kw-meta">
+                    <span class="badge badge-accent">2K-3K/mes SP</span>
+                    <span class="badge badge-outline">CPC R$8-14</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card card-accent">
+            <h4>Criterios de Selecao</h4>
+            <div class="grid-2">
+                <div>
+                    <p><strong>Por que so 7 keywords?</strong><br>Budget de R$33/dia = 2-3 cliques/dia. Mais keywords = dados fragmentados. Phrase match ja captura centenas de variacoes de cauda longa.</p>
+                </div>
+                <div>
+                    <p><strong>Por que nao "cirurgia plastica"?</strong><br>CPC R$15-25, intencao generica, taxa de conversao baixa. Com R$1K de budget, nao compensa o custo vs. retorno.</p>
+                </div>
+            </div>
+        </div>
+
+        <h3 style="margin-top: 2em;">Keywords Excluidas (e por que)</h3>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Keyword</th><th>Vol. SP/mes</th><th>Razao da exclusao</th></tr></thead>
+                <tbody>
+                    <tr><td>"cirurgia plastica"</td><td>20K-24K</td><td>CPC R$15-25, intencao muito generica</td></tr>
+                    <tr><td>"cirurgiao plastico"</td><td>8K-12K</td><td>Busca por profissional, nao procedimento</td></tr>
+                    <tr><td>"rinoplastia"</td><td>9K-11K</td><td>Ticket menor, mistura intencao com corporal/mama</td></tr>
+                    <tr><td>"blefaroplastia"</td><td>1.5K-2K</td><td>Volume e ticket baixos</td></tr>
+                    <tr><td>"bichectomia"</td><td>3K-4K</td><td>Ticket baixo (R$3-5K), CPC nao compensa</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     5. ANUNCIOS (RSAs)
+============================================================ -->
+<section>
+    <div class="container">
+        <p class="label">05 — Anuncios Responsivos de Pesquisa</p>
+        <h2>RSAs — Headlines e Descriptions</h2>
+        <div class="divider"></div>
+
+        <p class="subtitle">Cada RSA possui 15 headlines + 4 descriptions, zero pins. Todos os textos validados: headlines com max 30 chars, descriptions com max 90 chars.</p>
+
+        <div class="ad-preview">
+            <div class="ad-url"><span class="ad-badge">Patrocinado</span> smartplastica.com.br/cirurgia/corporal</div>
+            <div class="ad-headline">Lipo HD Sao Paulo — Cirurgioes Certificados SBCP</div>
+            <div class="ad-desc">Lipo HD, abdominoplastia e mommy makeover em Moema, SP. +2.000 pacientes satisfeitos.</div>
+        </div>
+
+        <div class="grid-2" style="margin-top: 2em;">
+            <div>
+                <h3>Corporal — 15 Headlines</h3>
+                <div class="table-wrap">
+                    <table>
+                        <thead><tr><th>#</th><th>Headline</th><th>Chars</th><th>Tipo</th></tr></thead>
+                        <tbody>
+                            <tr><td>1</td><td>Abdominoplastia em SP</td><td>21</td><td><span class="badge badge-dark">Keyword</span></td></tr>
+                            <tr><td>2</td><td>Lipo HD Sao Paulo</td><td>17</td><td><span class="badge badge-dark">Keyword</span></td></tr>
+                            <tr><td>3</td><td>Lipoaspiracao Moema</td><td>19</td><td><span class="badge badge-dark">Keyword</span></td></tr>
+                            <tr><td>4</td><td>Mommy Makeover em SP</td><td>20</td><td><span class="badge badge-dark">Keyword</span></td></tr>
+                            <tr><td>5</td><td>Cirurgioes Certificados SBCP</td><td>28</td><td><span class="badge badge-muted">Trust</span></td></tr>
+                            <tr><td>6</td><td>Consultoria Gratis por Video</td><td>28</td><td><span class="badge badge-outline">Diferencial</span></td></tr>
+                            <tr><td>7</td><td>+2.000 Pacientes Atendidos</td><td>26</td><td><span class="badge badge-muted">Social</span></td></tr>
+                            <tr><td>8</td><td>Parcelamento Facilitado</td><td>23</td><td><span class="badge badge-outline">Beneficio</span></td></tr>
+                            <tr><td>9</td><td>Resultado Natural e Seguro</td><td>26</td><td><span class="badge badge-outline">Beneficio</span></td></tr>
+                            <tr><td>10</td><td>Smart Plastica Moema</td><td>20</td><td><span class="badge badge-accent">Marca</span></td></tr>
+                            <tr><td>11</td><td>Agende Sua Consulta Hoje</td><td>24</td><td><span class="badge badge-accent">CTA</span></td></tr>
+                            <tr><td>12</td><td>Contorno Corporal Definido</td><td>26</td><td><span class="badge badge-outline">Beneficio</span></td></tr>
+                            <tr><td>13</td><td>Fale Conosco pelo WhatsApp</td><td>26</td><td><span class="badge badge-accent">CTA</span></td></tr>
+                            <tr><td>14</td><td>Acompanhamento Completo</td><td>23</td><td><span class="badge badge-outline">Diferencial</span></td></tr>
+                            <tr><td>15</td><td>5+ Anos de Experiencia</td><td>22</td><td><span class="badge badge-muted">Trust</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div>
+                <h3>Mama — 15 Headlines</h3>
+                <div class="table-wrap">
+                    <table>
+                        <thead><tr><th>#</th><th>Headline</th><th>Chars</th><th>Tipo</th></tr></thead>
+                        <tbody>
+                            <tr><td>1</td><td>Protese de Mama em SP</td><td>21</td><td><span class="badge badge-dark">Keyword</span></td></tr>
+                            <tr><td>2</td><td>Silicone Mama Moema</td><td>19</td><td><span class="badge badge-dark">Keyword</span></td></tr>
+                            <tr><td>3</td><td>Mastopexia Sao Paulo</td><td>20</td><td><span class="badge badge-dark">Keyword</span></td></tr>
+                            <tr><td>4</td><td>Mamoplastia em Moema</td><td>20</td><td><span class="badge badge-dark">Keyword</span></td></tr>
+                            <tr><td>5</td><td>Aumento de Mama com SBCP</td><td>24</td><td><span class="badge badge-dark">Keyword</span></td></tr>
+                            <tr><td>6</td><td>Consultoria Gratis por Video</td><td>28</td><td><span class="badge badge-outline">Diferencial</span></td></tr>
+                            <tr><td>7</td><td>+2.000 Pacientes Atendidos</td><td>26</td><td><span class="badge badge-muted">Social</span></td></tr>
+                            <tr><td>8</td><td>Parcelamento Facilitado</td><td>23</td><td><span class="badge badge-outline">Beneficio</span></td></tr>
+                            <tr><td>9</td><td>Volume e Proporcao Natural</td><td>26</td><td><span class="badge badge-outline">Beneficio</span></td></tr>
+                            <tr><td>10</td><td>Smart Plastica Moema</td><td>20</td><td><span class="badge badge-accent">Marca</span></td></tr>
+                            <tr><td>11</td><td>Agende Sua Consulta Hoje</td><td>24</td><td><span class="badge badge-accent">CTA</span></td></tr>
+                            <tr><td>12</td><td>Sustentacao e Harmonia</td><td>22</td><td><span class="badge badge-outline">Beneficio</span></td></tr>
+                            <tr><td>13</td><td>Fale Conosco pelo WhatsApp</td><td>26</td><td><span class="badge badge-accent">CTA</span></td></tr>
+                            <tr><td>14</td><td>Cirurgioes Certificados SBCP</td><td>28</td><td><span class="badge badge-muted">Trust</span></td></tr>
+                            <tr><td>15</td><td>5+ Anos de Experiencia</td><td>22</td><td><span class="badge badge-muted">Trust</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <h3 style="margin-top: 2em;">Descriptions (4 por RSA)</h3>
+        <div class="card" style="margin-top: 1em;">
+            <h4>Corporal</h4>
+            <ol style="padding-left: 1.2em; font-size: 0.95rem;">
+                <li style="margin-bottom: 0.5em;">Cirurgioes certificados pela SBCP. Consultoria gratuita por videochamada. Agende agora. <span class="badge badge-outline">87 chars</span></li>
+                <li style="margin-bottom: 0.5em;">Lipo HD, abdominoplastia e mommy makeover em Moema, SP. +2.000 pacientes satisfeitos. <span class="badge badge-outline">85 chars</span></li>
+                <li style="margin-bottom: 0.5em;">Parcelamento facilitado. Acompanhamento pre e pos-operatorio completo. Fale conosco. <span class="badge badge-outline">84 chars</span></li>
+                <li>Transforme seu corpo com seguranca. Clinica em Moema com fisioterapia pos integrada. <span class="badge badge-outline">84 chars</span></li>
+            </ol>
+        </div>
+        <div class="card" style="margin-top: 1em;">
+            <h4>Mama</h4>
+            <ol style="padding-left: 1.2em; font-size: 0.95rem;">
+                <li style="margin-bottom: 0.5em;">Protese de mama com cirurgioes certificados SBCP. Consultoria gratuita por videochamada. <span class="badge badge-outline">88 chars</span></li>
+                <li style="margin-bottom: 0.5em;">Mastopexia e mamoplastia com resultado natural. +2.000 pacientes em Moema, Sao Paulo. <span class="badge badge-outline">85 chars</span></li>
+                <li style="margin-bottom: 0.5em;">Parcelamento facilitado para sua cirurgia. Pre e pos-operatorio completo. Fale conosco. <span class="badge badge-outline">87 chars</span></li>
+                <li>Mais volume e sustentacao com seguranca. Clinica em Moema com equipe SBCP especializada. <span class="badge badge-outline">88 chars</span></li>
+            </ol>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     6. EXTENSOES
+============================================================ -->
+<section>
+    <div class="container">
+        <p class="label">06 — Extensoes de Anuncio</p>
+        <h2>Assets Vinculados a Campanha</h2>
+        <div class="divider"></div>
+
+        <div class="grid-2">
+            <div>
+                <h3>6 Sitelinks</h3>
+                <div class="table-wrap">
+                    <table>
+                        <thead><tr><th>Texto</th><th>Desc. 1</th></tr></thead>
+                        <tbody>
+                            <tr><td>Abdominoplastia</td><td>Remova excesso de pele e gordura</td></tr>
+                            <tr><td>Lipo HD</td><td>Definicao corporal com resultado HD</td></tr>
+                            <tr><td>Protese de Mama</td><td>Volume e proporcao com naturalidade</td></tr>
+                            <tr><td>Mommy Makeover</td><td>Lipo + abdominoplastia + mama</td></tr>
+                            <tr><td>Mastopexia</td><td>Levantamento e sustentacao da mama</td></tr>
+                            <tr><td>Consultoria Gratuita</td><td>Avaliacao sem compromisso por video</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div>
+                <h3>8 Callouts</h3>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.5em; margin-top: 1em;">
+                    <span class="badge badge-accent">Consultoria Gratis</span>
+                    <span class="badge badge-accent">Cirurgioes SBCP</span>
+                    <span class="badge badge-accent">Parcelamento Facilitado</span>
+                    <span class="badge badge-accent">+2.000 Pacientes</span>
+                    <span class="badge badge-accent">Fisioterapia Pos Inclusa</span>
+                    <span class="badge badge-accent">Clinica em Moema</span>
+                    <span class="badge badge-accent">Avaliacao por Video</span>
+                    <span class="badge badge-accent">5+ Anos de Experiencia</span>
+                </div>
+
+                <h3 style="margin-top: 2em;">Structured Snippet</h3>
+                <p><strong>Header:</strong> Tipos</p>
+                <p style="font-size: 0.95rem;">Abdominoplastia, Lipo HD, Protese de Mama, Mastopexia, Mommy Makeover, Rinoplastia</p>
+
+                <h3 style="margin-top: 2em;">Call Extension</h3>
+                <p style="font-size: 1.1rem; font-weight: 600; color: var(--primary);">(11) 91013-6326</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     7. NEGATIVAS
+============================================================ -->
+<section>
+    <div class="container">
+        <p class="label">07 — Palavras-chave Negativas</p>
+        <h2>Filtros de Protecao do Budget</h2>
+        <div class="divider"></div>
+
+        <div class="grid-2">
+            <div>
+                <h3>Campaign Level (20 negativas)</h3>
+                <h4 style="margin-top: 1em;">Informacional / Estudantes</h4>
+                <div class="neg-grid" style="margin-bottom: 1em;">
+                    <span class="neg-tag">"curso"</span>
+                    <span class="neg-tag">"faculdade"</span>
+                    <span class="neg-tag">"residencia medica"</span>
+                    <span class="neg-tag">"o que e"</span>
+                    <span class="neg-tag">"como e feita"</span>
+                    <span class="neg-tag">"passo a passo"</span>
+                    <span class="neg-tag">"wikipedia"</span>
+                </div>
+
+                <h4>Sem Intencao de Compra</h4>
+                <div class="neg-grid" style="margin-bottom: 1em;">
+                    <span class="neg-tag">"pelo sus"</span>
+                    <span class="neg-tag">"convenio"</span>
+                    <span class="neg-tag">"plano de saude"</span>
+                    <span class="neg-tag">"de graca"</span>
+                </div>
+
+                <h4>Curiosidade Morbida</h4>
+                <div class="neg-grid" style="margin-bottom: 1em;">
+                    <span class="neg-tag">"deu errado"</span>
+                    <span class="neg-tag">"morte"</span>
+                    <span class="neg-tag">"risco de morte"</span>
+                    <span class="neg-tag">"video cirurgia"</span>
+                    <span class="neg-tag">"arrependimento"</span>
+                </div>
+
+                <h4>Emprego / Carreira</h4>
+                <div class="neg-grid">
+                    <span class="neg-tag">"emprego"</span>
+                    <span class="neg-tag">"vaga"</span>
+                    <span class="neg-tag">"salario"</span>
+                    <span class="neg-tag">"quanto ganha"</span>
+                </div>
+            </div>
+            <div>
+                <h3>Ad Group Mama (4 negativas)</h3>
+                <p>Filtram buscas que nao sao de cirurgia estetica:</p>
+                <div class="neg-grid" style="margin-top: 1em;">
+                    <span class="neg-tag">"redutora"</span>
+                    <span class="neg-tag">"reducao"</span>
+                    <span class="neg-tag">"amamentacao"</span>
+                    <span class="neg-tag">"reconstrucao"</span>
+                </div>
+                <div class="card card-accent" style="margin-top: 2em;">
+                    <h4>Por que estas negativas sao criticas</h4>
+                    <p>Com budget limitado (R$33/dia, ~2-3 cliques), cada clique desperdicado em buscas informacionais ou sem intencao de compra representa 30-50% do budget diario perdido. Negativas agressivas protegem o investimento.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     8. PROJECOES
+============================================================ -->
+<section>
+    <div class="container">
+        <p class="label">08 — Projecoes de Performance</p>
+        <h2>Estimativas Mes 1-3</h2>
+        <div class="divider"></div>
+
+        <div class="grid-2">
+            <div class="card">
+                <h3>Moema (SP)</h3>
+                <div class="bar-row">
+                    <div class="bar-label"><span>Cliques/mes</span><span>55-85</span></div>
+                    <div class="bar-track"><div class="bar-fill" style="width: 42%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>CTR estimado</span><span>6%</span></div>
+                    <div class="bar-track"><div class="bar-fill" style="width: 60%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>Leads/mes</span><span>3-11</span></div>
+                    <div class="bar-track"><div class="bar-fill" style="width: 30%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>CPL estimado</span><span>R$ 91-333</span></div>
+                    <div class="bar-track"><div class="bar-fill" style="width: 70%"></div></div>
+                </div>
+                <p style="font-size: 0.85rem; color: var(--rose); margin-top: 1em;">CPC estimado: R$ 12-18 | Concorrencia alta em Moema</p>
+            </div>
+            <div class="card">
+                <h3>Pelotas (RS)</h3>
+                <div class="bar-row">
+                    <div class="bar-label"><span>Cliques/mes</span><span>100-200</span></div>
+                    <div class="bar-track"><div class="bar-fill" style="width: 65%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>CTR estimado</span><span>7%</span></div>
+                    <div class="bar-track"><div class="bar-fill" style="width: 70%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>Leads/mes</span><span>6-30</span></div>
+                    <div class="bar-track"><div class="bar-fill" style="width: 50%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>CPL estimado</span><span>R$ 33-167</span></div>
+                    <div class="bar-track"><div class="bar-fill" style="width: 45%"></div></div>
+                </div>
+                <p style="font-size: 0.85rem; color: var(--rose); margin-top: 1em;">CPC estimado: R$ 5-10 | Concorrencia moderada em Pelotas</p>
+            </div>
+        </div>
+
+        <div class="card card-dark" style="margin-top: 2em; text-align: center;">
+            <h3 style="font-size: 1.4rem;">Projecao Consolidada (Realista)</h3>
+            <div class="hero-meta" style="margin-top: 1.5em; justify-content: center;">
+                <div class="hero-meta-item">
+                    <div class="value">R$ 2K</div>
+                    <div class="meta-label">Investimento mensal</div>
+                </div>
+                <div class="hero-meta-item">
+                    <div class="value">~20</div>
+                    <div class="meta-label">Leads/mes estimados</div>
+                </div>
+                <div class="hero-meta-item">
+                    <div class="value">R$ 100</div>
+                    <div class="meta-label">CPL medio estimado</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     9. CONVERSION TRACKING
+============================================================ -->
+<section>
+    <div class="container">
+        <p class="label">09 — Conversion Tracking</p>
+        <h2>Acoes de Conversao Configuradas</h2>
+        <div class="divider"></div>
+
+        <div class="grid-3">
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 2.5rem; margin-bottom: 0.3em;">💬</div>
+                <h4>Clique WhatsApp</h4>
+                <p style="font-size: 0.9rem;">Tipo: WEBPAGE<br>Categoria: CONTACT<br>Contagem: 1 por interacao<br>Janela: 30 dias</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 2.5rem; margin-bottom: 0.3em;">📋</div>
+                <h4>Envio Formulario</h4>
+                <p style="font-size: 0.9rem;">Tipo: WEBPAGE<br>Categoria: SUBMIT_LEAD_FORM<br>Contagem: 1 por interacao<br>Janela: 30 dias</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 2.5rem; margin-bottom: 0.3em;">📞</div>
+                <h4>Ligacao Telefonica</h4>
+                <p style="font-size: 0.9rem;">Tipo: AD_CALL<br>Categoria: PHONE_CALL_LEAD<br>Contagem: 1 por interacao<br>Janela: 30 dias</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     10. CHECKLIST
+============================================================ -->
+<section>
+    <div class="container">
+        <p class="label">10 — Checklist Pre-Ativacao</p>
+        <h2>Antes de Ativar as Campanhas</h2>
+        <div class="divider"></div>
+
+        <div class="grid-2">
+            <div class="card">
+                <h3>Tecnico</h3>
+                <ul class="checklist">
+                    <li>Instalar Google Tag (gtag.js) no site smartplastica.com.br</li>
+                    <li>Configurar evento de conversao: clique no botao WhatsApp</li>
+                    <li>Configurar evento de conversao: envio do formulario de contato</li>
+                    <li>Verificar que todas as URLs dos sitelinks retornam 200 (sem 404)</li>
+                    <li>Testar site em mobile — botao WhatsApp visivel acima da dobra</li>
+                    <li>Verificar Page Speed > 50 (mobile)</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Operacional</h3>
+                <ul class="checklist">
+                    <li>Google Business Profile verificado — unidade Moema</li>
+                    <li>Google Business Profile verificado — unidade Pelotas</li>
+                    <li>Equipe alinhada: responder WhatsApp em ate 2h durante horario ativo</li>
+                    <li>Planilha de tracking: registrar leads, agendamentos, consultas</li>
+                    <li>Aguardar review dos RSAs pelo Google (24-48h)</li>
+                    <li>Favicon/Business Logo subido em ambas as contas</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+============================================================ -->
+<footer>
+    <div class="container">
+        <p><strong>SP3 Company</strong> — Assessoria de Marketing Digital</p>
+        <p style="margin-top: 0.5em;">Documento gerado em 25 de marco de 2026 | Google Ads MCC: 948-359-3990</p>
+        <p style="margin-top: 0.5em; font-size: 0.8rem; color: var(--taupe);">Estrategia e execucao via SINAPSE AI Agent System</p>
+    </div>
+</footer>
+
+</body>
+</html>
